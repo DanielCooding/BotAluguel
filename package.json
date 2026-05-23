@@ -1,0 +1,22 @@
+{
+  "name": "bot-apostado",
+  "version": "1.0.0",
+  "description": "Bot Discord multilocador para vendas e alugueis com Components V2.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register": "node register-commands.js",
+    "check": "node --check src/index.js && node --check register-commands.js",
+    "zip:discloud": "powershell -ExecutionPolicy Bypass -File scripts/package-discloud.ps1"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "dependencies": {
+    "discord.js": "14.26.4",
+    "dotenv": "17.4.2",
+    "mongodb": "7.2.0",
+    "qrcode": "^1.5.4"
+  }
+}
